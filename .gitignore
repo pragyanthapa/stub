@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+target/
+.anchor/
+
+# Build output
+dist/
+build/
+*.so
+
+# Env / secrets
+.env
+.env.*
+*.keypair.json
+id.json
+
+# AI session transcripts (proof-of-work artifacts — keep local, don't commit)
+claude-session.jsonl
+codex-session.jsonl
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
